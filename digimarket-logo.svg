@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" fill="none">
+  <title>DIGIMARKET - Concepto 3: Prisma Modular (Logo Completo)</title>
+  <g transform="translate(14, 10)">
+    <path fill="#2A6049" d="M 14 70 V 46 A 22 22 0 0 1 36 24 H 38 L 31 40 V 70 A 6 6 0 0 1 25 76 H 20 A 6 6 0 0 1 14 70 Z"/>
+    <path fill="#C95B3C" d="M 38 24 H 46 Q 50 24 50 28 V 45 A 9.5 9.5 0 0 1 31 45 V 40 Z"/>
+    <path fill="#1E4363" d="M 62 24 H 54 Q 50 24 50 28 V 45 A 9.5 9.5 0 0 0 69 45 V 40 Z"/>
+    <path fill="#EC812D" d="M 86 70 V 46 A 22 22 0 0 0 64 24 H 62 L 69 40 V 70 A 6 6 0 0 0 75 76 H 80 A 6 6 0 0 0 86 70 Z"/>
+  </g>
+  <text x="128" y="72" font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" letter-spacing="3.5" fill="#33241D">DIGIMARKET</text>
+</svg>

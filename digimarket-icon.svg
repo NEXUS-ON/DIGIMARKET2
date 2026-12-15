@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <title>DIGIMARKET - Concepto 3: Prisma Modular (Icono)</title>
+  <!-- Left modular pillar: Forest Green -->
+  <path fill="#2A6049" d="M 14 70 V 46 A 22 22 0 0 1 36 24 H 38 L 31 40 V 70 A 6 6 0 0 1 25 76 H 20 A 6 6 0 0 1 14 70 Z"/>
+  <!-- Inner-left canopy drop: Terracotta -->
+  <path fill="#C95B3C" d="M 38 24 H 46 Q 50 24 50 28 V 45 A 9.5 9.5 0 0 1 31 45 V 40 Z"/>
+  <!-- Inner-right canopy drop: Deep Blue -->
+  <path fill="#1E4363" d="M 62 24 H 54 Q 50 24 50 28 V 45 A 9.5 9.5 0 0 0 69 45 V 40 Z"/>
+  <!-- Right modular pillar: Vibrant Orange -->
+  <path fill="#EC812D" d="M 86 70 V 46 A 22 22 0 0 0 64 24 H 62 L 69 40 V 70 A 6 6 0 0 0 75 76 H 80 A 6 6 0 0 0 86 70 Z"/>
+</svg>
